@@ -1,0 +1,5 @@
+{
+  "name": "NoteStream - Personal Text Manager",
+  "description": "A clean, efficient two-column personal note manager for marketing messages and comment templates with click-to-copy functionality and local storage persistence.",
+  "requestFramePermissions": []
+}
