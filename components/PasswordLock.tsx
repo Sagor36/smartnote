@@ -12,7 +12,7 @@ const PasswordLock: React.FC<PasswordLockProps> = ({ onUnlock }) => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (password === 'X') {
+    if (password === 'XX') {
       setIsExiting(true);
       setTimeout(() => onUnlock('full'), 600);
     } else {
